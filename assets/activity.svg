@@ -14,7 +14,7 @@
 <text x="504" y="147" font-size="32" fill="#f2f6fc" font-weight="700" text-anchor="start">3 days</text>
 <rect x="704" y="92" width="1" height="56" rx="3" fill="#2b3b52"/>
 <text x="728" y="108" font-size="17" fill="#acbfd3" font-weight="400" text-anchor="start">Public repositories</text>
-<text x="728" y="147" font-size="32" fill="#f2f6fc" font-weight="700" text-anchor="start">18</text>
+<text x="728" y="147" font-size="32" fill="#f2f6fc" font-weight="700" text-anchor="start">17</text>
 <text x="32" y="212" font-size="20" fill="#f2f6fc" font-weight="700" text-anchor="start">Monthly contributions</text>
 <rect x="32" y="260" width="453" height="1" rx="3" fill="#213148"/>
 <rect x="32" y="317" width="453" height="1" rx="3" fill="#213148"/>
@@ -56,26 +56,26 @@
 <text x="536" y="251" font-size="16" fill="#f2f6fc" font-weight="400" text-anchor="start">Python</text>
 <rect x="696" y="241" width="190" height="8" rx="3" fill="#1c2c42"/>
 <rect x="696" y="241" width="190" height="8" rx="3" fill="#739dff"/>
-<text x="928" y="251" font-size="16" fill="#f2f6fc" font-weight="600" text-anchor="end">6</text>
+<text x="928" y="251" font-size="16" fill="#f2f6fc" font-weight="600" text-anchor="end">5</text>
 <text x="536" y="280" font-size="16" fill="#f2f6fc" font-weight="400" text-anchor="start">TypeScript</text>
 <rect x="696" y="270" width="190" height="8" rx="3" fill="#1c2c42"/>
-<rect x="696" y="270" width="127" height="8" rx="3" fill="#739dff"/>
+<rect x="696" y="270" width="152" height="8" rx="3" fill="#739dff"/>
 <text x="928" y="280" font-size="16" fill="#f2f6fc" font-weight="600" text-anchor="end">4</text>
 <text x="536" y="309" font-size="16" fill="#f2f6fc" font-weight="400" text-anchor="start">CSS</text>
 <rect x="696" y="299" width="190" height="8" rx="3" fill="#1c2c42"/>
-<rect x="696" y="299" width="32" height="8" rx="3" fill="#739dff"/>
+<rect x="696" y="299" width="38" height="8" rx="3" fill="#739dff"/>
 <text x="928" y="309" font-size="16" fill="#f2f6fc" font-weight="600" text-anchor="end">1</text>
 <text x="536" y="338" font-size="16" fill="#f2f6fc" font-weight="400" text-anchor="start">HTML</text>
 <rect x="696" y="328" width="190" height="8" rx="3" fill="#1c2c42"/>
-<rect x="696" y="328" width="32" height="8" rx="3" fill="#739dff"/>
+<rect x="696" y="328" width="38" height="8" rx="3" fill="#739dff"/>
 <text x="928" y="338" font-size="16" fill="#f2f6fc" font-weight="600" text-anchor="end">1</text>
 <text x="536" y="367" font-size="16" fill="#f2f6fc" font-weight="400" text-anchor="start">Jupyter Notebook</text>
 <rect x="696" y="357" width="190" height="8" rx="3" fill="#1c2c42"/>
-<rect x="696" y="357" width="32" height="8" rx="3" fill="#739dff"/>
+<rect x="696" y="357" width="38" height="8" rx="3" fill="#739dff"/>
 <text x="928" y="367" font-size="16" fill="#f2f6fc" font-weight="600" text-anchor="end">1</text>
 <text x="536" y="396" font-size="16" fill="#f2f6fc" font-weight="400" text-anchor="start">Unclassified</text>
 <rect x="696" y="386" width="190" height="8" rx="3" fill="#1c2c42"/>
-<rect x="696" y="386" width="158" height="8" rx="3" fill="#62738c"/>
+<rect x="696" y="386" width="190" height="8" rx="3" fill="#62738c"/>
 <text x="928" y="396" font-size="16" fill="#f2f6fc" font-weight="600" text-anchor="end">5</text>
 <rect x="32" y="425" width="896" height="1" rx="3" fill="#213148"/>
 <text x="32" y="466" font-size="20" fill="#f2f6fc" font-weight="700" text-anchor="start">Daily contributions</text>
